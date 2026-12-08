@@ -1,0 +1,44 @@
+program {
+  - statements:     statements {
+      - items: [
+        select_stmt {
+          - select_clause:             select_clause {
+              - selectKw:                 keyword {
+                  - text: SELECT
+                }
+              - columns:                 columns {
+                  - items: [
+                    binary_expr {
+                      - left:                         binary_expr {
+                          - left:                             number {
+                              - text: 5
+                            }
+                          - op:                             keyword {
+                              - text: +
+                            }
+                          - right:                             binary_expr {
+                              - left:                                 number {
+                                  - text: 2
+                                }
+                              - op:                                 keyword {
+                                  - text: *
+                                }
+                              - right:                                 number {
+                                  - text: 5
+                                }
+                            }
+                        }
+                      - op:                         keyword {
+                          - text: -
+                        }
+                      - right:                         number {
+                          - text: 1
+                        }
+                    }
+                  ]
+                }
+            }
+        }
+      ]
+    }
+}
